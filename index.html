@@ -38,6 +38,7 @@
   .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--text);font-weight:700;min-height:44px}
   .brand-mark{width:34px;height:34px;flex:0 0 34px;border:1px solid var(--cyan-dim);border-radius:8px;display:grid;place-items:center;font-family:var(--mono);font-size:13px;font-weight:600;color:var(--cyan);background:rgba(47,212,232,.08)}
   .brand small{display:block;font-family:var(--mono);font-weight:400;font-size:10px;letter-spacing:.06em;line-height:1.45;color:var(--faint);text-transform:uppercase;max-width:410px;margin-top:2px}
+  .brand small span{display:block}
   .brand>span:last-child{min-width:0}
   @media(max-width:640px){.nav-inner{gap:10px;padding:9px 0}.brand{gap:8px;font-size:14.5px;min-width:0;flex:1 1 auto}.brand-mark{width:30px;height:30px;flex-basis:30px;font-size:11.5px}.brand small{font-size:8.5px;letter-spacing:.04em;max-width:190px}header.nav nav.links{flex:0 0 auto}header.nav nav.links a.cta{font-size:12.5px;line-height:1.25;text-align:center;white-space:normal;max-width:96px;padding:8px 10px;margin-left:0}}
   nav.links{margin-left:auto;display:flex;align-items:center;gap:4px}
@@ -53,8 +54,9 @@
   @media(min-width:960px){.hero-grid{grid-template-columns:minmax(0,1.02fr) minmax(0,1fr);align-items:center;gap:44px}}
   .hero-top{margin-bottom:30px}
   .hero-grid h1{margin-top:0}
-  @media(max-width:700px){.hero-top .proof-bar{display:grid;grid-template-columns:1fr 1fr}.hero-top .proof-bar li{display:flex;align-items:center;flex-wrap:wrap;gap:0 5px}}
-  @media(min-width:960px){.hero-top .proof-bar{display:grid;grid-template-columns:repeat(4,1fr)}.hero-top .proof-bar li{display:flex;align-items:center;flex-wrap:wrap;gap:0 5px}}
+  @media(max-width:700px){.hero-top .proof-bar{display:grid;grid-template-columns:1fr 1fr}.hero-top .proof-bar li{display:flex;align-items:center;flex-wrap:wrap;gap:0 5px}.hero-top .proof-bar li:last-child{grid-column:1/-1}}
+  @media(min-width:701px) and (max-width:959px){.hero-top .proof-bar li:last-child{flex:1 1 100%}}
+  @media(min-width:960px){.hero-top .proof-bar{display:grid;grid-template-columns:1fr 1.35fr 2.65fr}.hero-top .proof-bar li{display:flex;align-items:center;flex-wrap:wrap;gap:0 5px}}
   .status-pill{display:inline-flex;align-items:center;gap:9px;font-family:var(--mono);font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--teal);border:1px solid rgba(46,230,168,.4);background:rgba(46,230,168,.07);padding:7px 13px;border-radius:999px}
   .dot{width:8px;height:8px;border-radius:50%;background:var(--teal);animation:pulse 2.4s infinite}
   @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(46,230,168,.45)}70%{box-shadow:0 0 0 8px rgba(46,230,168,0)}100%{box-shadow:0 0 0 0 rgba(46,230,168,0)}}
@@ -252,7 +254,7 @@
   <div class="wrap nav-inner">
     <a class="brand" href="#top" aria-label="Madhuraveeran G — back to top">
       <span class="brand-mark" aria-hidden="true">MG</span>
-      <span>Madhuraveeran G<small>Smart Factory Solution Architect · Industrial Automation Expert · Industrial IT Software Expert</small></span>
+      <span>Madhuraveeran G<small><span>Smart Factory Solution Architect</span><span>Industrial Automation and Industrial IT Software Expert</span></small></span>
     </a>
     <nav class="links" aria-label="Sections">
       <a href="#problems">Problems</a><a href="#offers">Ways to engage</a><a href="#services">Services</a>
@@ -275,9 +277,8 @@
         </div>
         <ul class="proof-bar">
           <li><b>10 years</b> automation &amp; Smart Factory</li>
-          <li><b>ISA-95 L4–L0</b> one engineer, no hand-offs</li>
-          <li>Water · Oil &amp; Gas · Automotive</li>
-          <li><b>Bengaluru</b> · remote, on-site by arrangement</li>
+          <li><b>ISA-95 L0 to L4</b> one engineer, no hand-offs</li>
+          <li>Automotive · Water &amp; Wastewater · Oil &amp; Gas · Utilities · Pharma · FMCG</li>
         </ul>
         <p class="reply">I reply within 1 day · <a href="mailto:madhura773@gmail.com">madhura773@gmail.com</a></p>
         <ul class="capability-chips" aria-label="Capabilities">
@@ -287,6 +288,7 @@
           <li>Maintenance Management</li>
           <li>Custom MES</li>
           <li>Production Reporting</li>
+          <li>Machine OEE &amp; KPI Dashboard</li>
           <li>IoT Integration</li>
           <li>PLC Programming</li>
           <li>SCADA/HMI Design</li>
@@ -587,6 +589,7 @@
         <ul class="sector-chips" aria-label="Sectors with familiar experience">
           <li>Automotive</li>
           <li>Water &amp; Wastewater</li>
+          <li>Oil &amp; Gas</li>
           <li>Utilities</li>
           <li>Pharma</li>
           <li>FMCG</li>
