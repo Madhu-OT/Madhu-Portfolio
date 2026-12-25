@@ -63,7 +63,6 @@
   @media(max-width:560px){.profile-row{gap:14px}.profile-photo{width:84px;height:84px;flex-basis:84px}.profile-name{font-size:1.18rem}}
   .capability-chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:18px 0 4px;padding:0}
   .capability-chips li{font-family:var(--mono);font-size:12px;line-height:1.3;font-weight:500;color:#dff4fa;border:1px solid rgba(47,212,232,.55);background:linear-gradient(180deg,rgba(47,212,232,.20),rgba(47,212,232,.12));box-shadow:inset 0 1px 0 rgba(255,255,255,.08),0 4px 14px rgba(47,212,232,.08);border-radius:999px;padding:7px 12px;white-space:nowrap}
-  .capability-chips li:first-child{color:#06222b;background:var(--cyan);border-color:var(--cyan);font-weight:600;box-shadow:0 6px 18px rgba(47,212,232,.22)}
   @media(max-width:560px){.capability-chips{gap:7px}.capability-chips li{font-size:11.5px;padding:6px 10px}}
   .lede{font-size:1.08rem;color:#c6d6e4;max-width:34em;margin:0 0 14px}
   .lede strong{color:var(--text)}
@@ -213,15 +212,10 @@
   @media(max-width:819px){.collab-countries{margin-left:0}}
   .platforms{margin:20px 0 0;padding-top:16px;border-top:1px dashed var(--line);font-family:var(--mono);font-size:12px;color:var(--muted);line-height:1.9}
   .platforms b{color:var(--faint);font-weight:500;letter-spacing:.12em;text-transform:uppercase;font-size:10.5px}
-  .exp-head{margin:26px 0 6px;padding-top:20px;border-top:1px dashed var(--line);font-family:var(--mono);font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--cyan)}
-  .exp-list{list-style:none;margin:0;padding:0}
-  .exp-item{display:grid;gap:3px;padding:15px 0;border-top:1px solid var(--line)}
-  .exp-item:first-child{border-top:0}
-  @media(min-width:820px){.exp-item{grid-template-columns:190px minmax(0,1fr);gap:28px}}
-  .exp-when{font-family:var(--mono);font-size:12px;letter-spacing:.04em;color:var(--faint);padding-top:3px;white-space:nowrap}
-  .exp-what b{display:block;font-size:15.5px;line-height:1.35}
-  .exp-what b .exp-co{color:var(--cyan);font-weight:600}
-  .exp-what span{display:block;color:var(--muted);font-size:13.5px;margin-top:2px;max-width:56em}
+  .group-head{margin:0 0 14px;font-family:var(--mono);font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--cyan)}
+  .group-head.exp{margin-top:34px}
+  .exp-card .case-tag{color:var(--cyan)}
+  .exp-card h3 .exp-co{color:var(--cyan);font-weight:600}
 
   .faq{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:rgba(10,21,33,.7)}
   .faq details{border-top:1px solid var(--line)}
@@ -253,7 +247,7 @@
       <span>Madhuraveeran G<small>Smart Factory Solution Architect · Industrial Automation Expert · Industrial IT Software Expert</small></span>
     </a>
     <nav class="links" aria-label="Sections">
-      <a href="#problems">Problems</a><a href="#offers">Ways to engage</a><a href="#proof">Proof</a>
+      <a href="#problems">Problems</a><a href="#offers">Ways to engage</a><a href="#proof">Experience</a>
       <a href="#services">Services</a><a href="#faq">FAQ</a>
       <a class="cta" href="mailto:madhura773@gmail.com?subject=Smart%20Factory%20consulting%20enquiry">Book a discovery call</a>
     </nav>
@@ -418,10 +412,11 @@
 
   <section class="block" id="proof">
     <div class="sec-head">
-      <p class="sec-kicker">Proof</p>
-      <h2>Work behind the offer</h2>
-      <p>Real scope, anonymised. No invented figures — outcomes are stated the way the plant experienced them.</p>
+      <p class="sec-kicker">Experience &amp; proof</p>
+      <h2>Experience &amp; proof behind the offer</h2>
+      <p>Delivered scope first, then the roles behind it. Client work is anonymised and no figures are invented — outcomes are stated the way the plant experienced them.</p>
     </div>
+    <h3 class="group-head">Proof — delivered scope</h3>
     <div class="cards three">
       <article class="card case">
         <span class="case-tag">Custom MES · India</span>
@@ -452,6 +447,29 @@
       </article>
     </div>
     <p class="nda">Client names withheld under confidentiality; sectors, scope and stack are as delivered. The dashboard above is illustrative and labelled as such.</p>
+    <h3 class="group-head exp">Experience — roles behind it</h3>
+    <div class="cards">
+      <article class="card exp-card">
+        <span class="case-tag">2026 – Present · Bengaluru</span>
+        <h3>Technical Expert — <span class="exp-co">Volkswagen Group Digital Solutions [India]</span></h3>
+        <p>Supporting Scania Smart Factory projects from Bengaluru. The work covers Smart Factory initiatives and industrial digitalisation / Industry 4.0, Ignition development, support and programming, and solution architecting and system design in collaboration with internal stakeholders. It also includes databases and manufacturing IT systems, product traceability and genealogy, and core MES functions.</p>
+      </article>
+      <article class="card exp-card">
+        <span class="case-tag">2023 – 2026 · India</span>
+        <h3>System Engineer, Smart Factory — <span class="exp-co">Saint-Gobain India</span></h3>
+        <p>Delivered plant-wide Ignition Perspective MES/SCADA: OPC UA equipment connectivity, production tracking, categorised downtime and OEE, quality checks and batch traceability. Built KPI/OPI dashboards, SQL reporting and historian data, REST API integrations and ISA-18.2 alarm management, and integrated MES with SAP so production postings reached ERP without retyping.</p>
+      </article>
+      <article class="card exp-card">
+        <span class="case-tag">2020 – 2023 · Muscat, Oman</span>
+        <h3>PLC/SCADA System Engineer — <span class="exp-co">Delta International</span></h3>
+        <p>PLC/SCADA engineering for Water and Oil &amp; Gas projects. Programmed PLC/RTU systems and built SCADA/HMI graphics from P&amp;IDs and control write-ups, with redundancy, historians, drives and protocol gateways over OPC UA, Modbus and Profinet. Carried projects through FDS, loop checks, FAT/SAT and site commissioning, handing over SOPs and O&amp;M manuals.</p>
+      </article>
+      <article class="card exp-card">
+        <span class="case-tag">2017 – 2020 · Bangalore/Hosur</span>
+        <h3>Sr Application Engineer, PLC/SCADA — <span class="exp-co">Control and Automation Systems (CAS)</span></h3>
+        <p>Control panels, sensors and field commissioning through to PLC programming in Ladder, FBD and Structured Text, and SCADA/HMI development. Grew into IIoT and MES integration and project leadership — BOMs, I/O lists, testing and commissioning documents, and troubleshooting on the floor. The hardware-close foundation behind every Smart Factory system designed since.</p>
+      </article>
+    </div>
   </section>
 
   <section class="block" id="services">
@@ -535,29 +553,6 @@
           <p>Working day to day with engineers across the UK, US, China, Italy, Germany, Sweden and wider Europe — across time zones, standards and plant cultures. Your system is designed to the level those teams expect, and explained in plain terms on your floor.</p>
         </div>
       </div>
-      <h3 class="exp-head">Experience</h3>
-      <ol class="exp-list">
-        <li class="exp-item">
-          <span class="exp-when">2026 – Present</span>
-          <span class="exp-what"><b>Technical Expert — <span class="exp-co">Volkswagen Group Digital Solutions [India]</span></b>
-          <span>Supporting global Scania Smart Factory projects from Bengaluru, working at the scale of a global automotive group rather than a single plant. The work centres on system integration and solution architecture — how plant systems, data and standards fit together so a solution built for one line can hold up across plants and countries. It is done in daily collaboration with international engineers across the UK, US, China, Italy, Germany, Sweden and wider Europe. For your plant, that means the same architecture discipline and integration rigour, applied at a size and pace that suits an owner-led factory.</span></span>
-        </li>
-        <li class="exp-item">
-          <span class="exp-when">2023 – 2026</span>
-          <span class="exp-what"><b>System Engineer, Smart Factory — <span class="exp-co">Saint-Gobain India</span></b>
-          <span>Delivered plant-wide Ignition Perspective SCADA/MES, connecting equipment over OPC UA into one consistent tag model. Built production tracking with categorised downtime and OEE, quality checks and batch traceability, and KPI/OPI dashboards for operators through to management. Underneath sat SQL reporting and historian data, REST API integrations, ISA-18.2 alarm management operators could trust, and MES–SAP integration so production postings reached ERP without retyping. The result owners care about: one trusted picture of the shift, generated from live data instead of compiled by hand.</span></span>
-        </li>
-        <li class="exp-item">
-          <span class="exp-when">2020 – 2023</span>
-          <span class="exp-what"><b>PLC/SCADA System Engineer — <span class="exp-co">Delta International, Muscat, Oman</span></b>
-          <span>Gulf project experience across Water and Oil &amp; Gas, where control systems have to be right first time and documented to prove it. Programmed PLC/RTU systems and built SCADA/HMI graphics directly from P&amp;IDs and control write-ups, with redundancy, historians, VFD integration and protocol gateways over OPC UA, Modbus and Profinet. Carried projects through FDS, loop checks, FAT/SAT and site commissioning, and handed over with SOPs and O&amp;M manuals the plant team could actually run from. That proven signal base is why dashboards built on top of my control work can be trusted.</span></span>
-        </li>
-        <li class="exp-item">
-          <span class="exp-when">2017 – 2020</span>
-          <span class="exp-what"><b>Sr Application Engineer, PLC/SCADA — <span class="exp-co">Control and Automation Systems (CAS), Bangalore/Hosur</span></b>
-          <span>Where the full-stack path began: control panels, sensors and field commissioning, through to PLC programming in Ladder, FBD and Structured Text and SCADA/HMI development. Grew into IIoT and MES integration and project leadership — owning BOMs, I/O lists, test and commissioning documents, and troubleshooting on the floor when a line would not behave. Working this close to the hardware taught me how plant data is really created, and where it goes wrong. Every Smart Factory system I design now is grounded in that reality, not just the software layer.</span></span>
-        </li>
-      </ol>
       <p class="platforms"><b>Platforms &amp; standards</b><br />Ignition Perspective / Vision · Sepasoft · Siemens systems · Wonderware · FactoryTalk · PostgreSQL · MS SQL Server · Time-series DB · OPC UA · MQTT · ISA-95 · ISA-18.2 · IEC 61131-3 · Agile methodology</p>
     </div>
   </section>
