@@ -218,6 +218,13 @@
   .group-head.exp{margin-top:34px}
   .exp-card .case-tag{color:var(--cyan)}
   .exp-card h3 .exp-co{color:var(--cyan);font-weight:600}
+  .card ul.exp-bullets{margin:0;gap:7px}
+  .card ul.exp-bullets li{font-size:14.5px;color:var(--muted);line-height:1.55;padding-left:16px}
+  .card ul.exp-bullets li::before{content:"";left:1px;top:.62em;width:5px;height:5px;border-radius:50%;background:var(--cyan)}
+  .sectors{margin-top:22px;padding-top:18px;border-top:1px dashed var(--line);display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px}
+  .sectors-head{margin:0;font-family:var(--mono);font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--amber)}
+  .sector-chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
+  .sector-chips li{font-family:var(--mono);font-size:12px;font-weight:600;letter-spacing:.03em;color:#ffe2b0;border:1px solid rgba(255,179,64,.45);background:rgba(255,179,64,.08);border-radius:999px;padding:6px 12px;white-space:nowrap}
 
   .faq{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:rgba(10,21,33,.7)}
   .faq details{border-top:1px solid var(--line)}
@@ -514,22 +521,50 @@
       <article class="card exp-card">
         <span class="case-tag">2026 – Present · Bengaluru</span>
         <h3>Technical Expert — <span class="exp-co">Volkswagen Group Digital Solutions [India]</span></h3>
-        <p>Supporting Volkswagen Group global factories in Europe from Bengaluru. The work covers Smart Factory initiatives and industrial digitalisation / Industry 4.0, Ignition development, support and programming, and solution architecting and system design in collaboration with internal stakeholders. It also includes databases and manufacturing IT systems, product traceability and genealogy, and core MES functions.</p>
+        <ul class="exp-bullets">
+          <li>Supporting Volkswagen Group global factories in Europe from Bengaluru</li>
+          <li>Smart Factory initiatives and industrial digitalisation / Industry 4.0</li>
+          <li>Ignition development, support and programming</li>
+          <li>Solution architecting and system design, in collaboration with internal stakeholders</li>
+          <li>Databases and manufacturing IT systems</li>
+          <li>Product traceability and genealogy, and core MES functions</li>
+        </ul>
       </article>
       <article class="card exp-card">
         <span class="case-tag">2023 – 2026 · India</span>
         <h3>System Engineer, Smart Factory — <span class="exp-co">Saint-Gobain India</span></h3>
-        <p>Delivered plant-wide Ignition Perspective MES/SCADA: OPC UA equipment connectivity, production tracking, categorised downtime and OEE, quality checks and batch traceability. Built KPI/OPI dashboards, SQL reporting and historian data, REST API integrations and ISA-18.2 alarm management, and integrated MES with SAP so production postings reached ERP without retyping.</p>
+        <ul class="exp-bullets">
+          <li>Delivered plant-wide Ignition Perspective MES/SCADA</li>
+          <li>OPC UA equipment connectivity</li>
+          <li>Production tracking, categorised downtime and OEE</li>
+          <li>Quality checks and batch traceability</li>
+          <li>KPI/OPI dashboards, SQL reporting and historian data</li>
+          <li>REST API integrations and ISA-18.2 alarm management</li>
+          <li>Integrated MES with SAP, so production postings reached ERP without retyping</li>
+        </ul>
       </article>
       <article class="card exp-card">
         <span class="case-tag">2020 – 2023 · Muscat, Oman</span>
         <h3>PLC/SCADA System Engineer — <span class="exp-co">Delta International</span></h3>
-        <p>PLC/SCADA engineering for Water and Oil &amp; Gas projects. Programmed PLC/RTU systems and built SCADA/HMI graphics from P&amp;IDs and control write-ups, with redundancy, historians, drives and protocol gateways over OPC UA, Modbus and Profinet. Carried projects through FDS, loop checks, FAT/SAT and site commissioning, handing over SOPs and O&amp;M manuals.</p>
+        <ul class="exp-bullets">
+          <li>PLC/SCADA engineering for Water and Oil &amp; Gas projects</li>
+          <li>Programmed PLC/RTU systems and built SCADA/HMI graphics from P&amp;IDs and control write-ups</li>
+          <li>Redundancy, historians, drives and protocol gateways over OPC UA, Modbus and Profinet</li>
+          <li>Carried projects through FDS, loop checks, FAT/SAT and site commissioning</li>
+          <li>Handed over SOPs and O&amp;M manuals</li>
+        </ul>
       </article>
       <article class="card exp-card">
         <span class="case-tag">2017 – 2020 · Bangalore/Hosur</span>
         <h3>Sr Application Engineer, PLC/SCADA — <span class="exp-co">Control and Automation Systems (CAS)</span></h3>
-        <p>Control panels, sensors and field commissioning through to PLC programming in Ladder, FBD and Structured Text, and SCADA/HMI development. Grew into IIoT and MES integration and project leadership — BOMs, I/O lists, testing and commissioning documents, and troubleshooting on the floor. The hardware-close foundation behind every Smart Factory system designed since.</p>
+        <ul class="exp-bullets">
+          <li>Control panels, sensors and field commissioning</li>
+          <li>PLC programming in Ladder, FBD and Structured Text</li>
+          <li>SCADA/HMI development</li>
+          <li>Grew into IIoT and MES integration and project leadership</li>
+          <li>BOMs, I/O lists, testing and commissioning documents</li>
+          <li>Troubleshooting on the floor — the hardware-close foundation behind every Smart Factory system designed since</li>
+        </ul>
       </article>
     </div>
   </section>
@@ -546,6 +581,16 @@
         <div class="why-item"><b>Global automotive scale</b><span>Smart Factory systems engineered to standards that hold up across plants and countries.</span></div>
         <div class="why-item"><b>Plant-wide Ignition MES delivery</b><span>Production, downtime, traceability and MES–SAP integration, delivered end to end.</span></div>
         <div class="why-item"><b>Direct senior, no hand-offs</b><span>The person who designs your architecture commissions it and supports it.</span></div>
+      </div>
+      <div class="sectors">
+        <h3 class="sectors-head">Familiar sector experience</h3>
+        <ul class="sector-chips" aria-label="Sectors with familiar experience">
+          <li>Automotive</li>
+          <li>Water &amp; Wastewater</li>
+          <li>Utilities</li>
+          <li>Pharma</li>
+          <li>FMCG</li>
+        </ul>
       </div>
       <div class="intl">
         <h3 class="intl-head">International exposure</h3>
